@@ -1,0 +1,64 @@
+# Common
+base_url = "https://wuys.cc"
+compile_sass = true
+build_search_index = true
+generate_sitemap = true
+generate_robots_txt = true
+minify_html = true
+theme = "radion"
+author = "meow"
+
+taxonomies = [
+  { name = "tags", feed = false }
+]
+
+[markdown]
+bottom_footnotes = true
+external_links_target_blank = true
+external_links_external = true
+external_links_no_referrer = true
+lazy_async_image = true
+github_alerts = true
+insert_anchor_links = "heading"
+
+[markdown.highlighting]
+style = "class"
+# Theme gallery: https://textmate-grammars-themes.netlify.app/
+dark_theme = "material-theme-palenight"
+light_theme = "everforest-light"
+error_on_missing_language = true
+
+[search]
+index_format = "elasticlunr_json"
+include_title = true
+include_description = true
+include_content = true
+
+[extra]
+author = "wuys"
+github = "https://github.com/wuyscc"
+codeblock = true
+latex = true
+enable_search = true
+favicon = true
+radion_title = "blog - wuys"
+theme = "toogle"
+
+## Radion menu
+radion_menu = [
+  { url = "$BASE_URL", name = "home" },
+  { url = "$BASE_URL/tags", name = "tags" },
+  { url = "$BASE_URL/about", name = "about" }
+]
+
+## Radion comment
+comments = true
+giscus_repo = "wuyscc/blog"
+giscus_repo_id = "R_kgDOQBBFMw"
+giscus_data_category_id = "DIC_kwDOQBBFM84CwjH3"
+giscus_reaction = 0
+
+## Custom font
+font_cdn = "fontsource"
+font_name = "Maple Mono"
+font_weights = [300, 400, 500, 700]

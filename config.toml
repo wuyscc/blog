@@ -48,7 +48,8 @@ theme = "toogle"
 radion_menu = [
   { url = "$BASE_URL", name = "home" },
   { url = "$BASE_URL/tags", name = "tags" },
-  { url = "$BASE_URL/about", name = "about" }
+  { url = "$BASE_URL/about", name = "about" },
+  { url = "https://meow.wuys.cc", name = "tools" }
 ]
 
 ## Radion comment
